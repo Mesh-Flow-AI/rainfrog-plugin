@@ -1,0 +1,20 @@
+{
+  "name": "rainfrog",
+  "displayName": "Rainfrog",
+  "version": "1.0.0",
+  "description": "Build image and video campaigns on your Rainfrog canvas from Claude.",
+  "author": {
+    "name": "Rainfrog S.r.l.",
+    "email": "support@rainfrog.ai",
+    "url": "https://www.rainfrog.ai"
+  },
+  "homepage": "https://www.rainfrog.ai/mcp",
+  "repository": "https://github.com/filopietramesh/rainfrog-claude-plugin",
+  "license": "LicenseRef-Rainfrog-Proprietary",
+  "keywords": ["image", "video", "campaigns", "studio", "canvas"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://www.rainfrog.ai/mcp",
+  "supportUrl": "https://www.rainfrog.ai/contact",
+  "privacyPolicyUrl": "https://www.rainfrog.ai/privacy",
+  "termsOfServiceUrl": "https://www.rainfrog.ai/terms"
+}

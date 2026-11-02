@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "rainfrog": {
+      "type": "http",
+      "url": "https://mcp.rainfrog.ai/mcp"
+    }
+  }
+}
