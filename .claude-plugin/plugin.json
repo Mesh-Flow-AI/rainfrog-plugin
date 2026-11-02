@@ -9,7 +9,7 @@
     "url": "https://www.rainfrog.ai"
   },
   "homepage": "https://www.rainfrog.ai/mcp",
-  "repository": "https://github.com/filopietramesh/rainfrog-claude-plugin",
+  "repository": "https://github.com/Mesh-Flow-AI/rainfrog-claude-plugin",
   "license": "LicenseRef-Rainfrog-Proprietary",
   "keywords": ["image", "video", "campaigns", "studio", "canvas"],
   "icon": "./assets/logo.png",
