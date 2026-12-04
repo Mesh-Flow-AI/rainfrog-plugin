@@ -1,0 +1,8 @@
+{
+  "name": "rainfrog",
+  "owner": { "name": "Rainfrog", "email": "support@rainfrog.ai" },
+  "metadata": { "description": "Official Rainfrog plugin marketplace for Claude Code." },
+  "plugins": [
+    { "name": "rainfrog", "source": "./", "description": "Build image and video campaigns on your Rainfrog canvas from Claude.", "homepage": "https://www.rainfrog.ai/claude" }
+  ]
+}

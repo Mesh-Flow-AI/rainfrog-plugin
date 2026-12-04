@@ -10,7 +10,7 @@ Use this skill to change the canvas. Node roles and wires are in `rainfrog-canva
 1. Call `get_project` before editing. It returns the revision, the nodes, and the wires (`id`, `fromNode`, `fromHandle`, `toNode`, `toHandle`). Use `get_canvas_context` when you only need the nodes the user is talking about.
 2. Call `inspect_nodes` on the nodes you will change, and `get_node_schema` before adding a type you have not used in this project.
 3. Asset nodes take an id from `list_assets`. Patch `modelId`, `productId`, `customStyleId`, or `customEnvironmentId`. Do not invent image URLs or prompt recipes.
-4. Add a node with `add_node`. The new id is in `touchedNodeIds`. Then connect it with `connect_nodes`, using `fromNodeId`, `fromHandle`, `toNodeId`, and `toHandle`. Pass the revision returned by the previous call.
+4. Add a node with `add_node`. The new id is in `touchedNodeIds`. Then connect it with `connect_nodes`, using `fromNodeId`, `fromHandle`, `toNodeId`, and `toHandle`. Pass the revision returned by the previous call. A new Image Generator is Rainfrog Core. Do not connect `props` to it. Set `model` to another image model first when the shot needs reference pictures.
 5. Place inputs to the left of the node they feed, about 40–60 px away, and generators to the right. `move_node` repositions an existing node. `auto_place_input` drops a fitting input just left of a handle and connects it. It does not choose a library asset, so set the id afterward with `update_node`.
 6. A single-value input that already has a wire rejects `connect_nodes`. `disconnect_nodes` that edge, then connect again.
 7. Prefer a helper when it matches the job:

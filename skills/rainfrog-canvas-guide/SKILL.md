@@ -53,12 +53,15 @@ Inputs that are not marked multiple take one wire. If one is already connected, 
 | Video, or a generated video | `video` or `result` | Seedance | `video` (3 clips max) |
 
 Kling 3.0 `references` takes at most 3 characters and products together.
+Mention connected references in `promptText` or shot prompts with `@Ref:nodeId`; only mentioned references are sent as Kling elements, in order of first mention.
 
 ## What the Image Generator receives
 
 Rainfrog merges the connected character, products, style, environment, and text. You do not assemble that prompt yourself.
 
 `props` are extra pictures. When any are connected, the generator edits from those pictures instead of starting from text alone.
+
+Rainfrog Core (`model` `rainfrog`) has no References input. Do not connect `props` to it. `connect_nodes` rejects that wire, and setting `model` to `rainfrog` removes `props` wires already on that generator. Pick another image model when the shot needs reference pictures.
 
 Presets, passed as `preset`. `get_node_schema` lists these values:
 
@@ -73,10 +76,10 @@ Aspect ratio: `1:1`, `16:9`, `9:16`, `4:3`, `3:4`. Resolution: `1K`, `2K`, `4K`.
 
 Image models, passed as `model`:
 
-- `gemini-25-flash-image` — Gemini 2.5 Flash, the cheaper draft.
+- `rainfrog` — Rainfrog Core.
 - `nano-banana-pro` — Nano Banana Pro.
-- `nano-banana-2` — Nano Banana 2.
-- `gpt-image-2` — GPT Image 2. No 4K.
+- `nano-banana-2` — Nano Banana 2.1.
+- `gpt-image-2` — GPT Image 2.5 Sunburst. No 4K.
 - `seedream-5-0-pro` — Seedream 5.0 Pro. No 4K.
 
 ## Layouts
@@ -91,7 +94,7 @@ Put inputs on the left and the generator on the right. Leave about 40–60 px be
 
 **Same person, several scenes.** Character and products into a Full Body node. Its `front`, `side`, or `back` feeds `character` on each Image Generator. Give every generator its own Text and, when the place changes, its own Environment.
 
-**Edit a picture.** `create_image_edit_branch` from the still's output handle. It adds a `generic` Image Generator and a Text node, wires the still into `props`, and wires the text into `description`.
+**Edit a picture.** `create_image_edit_branch` from the still's output handle. It adds a `generic` Image Generator and a Text node, wires the still into `props`, and wires the text into `description`. That generator is not Rainfrog Core, because Rainfrog Core cannot take References.
 
 **Image to video.** `create_video_branch` from the still. It connects that still to `image` on a new Video Generator (first frame). Add another still to `endImage` only when the ending frame matters. Add Text to the `text` input, or set `promptText`.
 

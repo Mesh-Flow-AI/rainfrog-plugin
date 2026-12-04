@@ -2,14 +2,14 @@
   "name": "rainfrog",
   "displayName": "Rainfrog",
   "version": "1.0.0",
-  "description": "Build image and video campaigns on your Rainfrog canvas from Claude.",
+  "description": "Build image and video campaigns on your Rainfrog canvas.",
   "author": {
-    "name": "Rainfrog S.r.l.",
+    "name": "Mesh Flow LLC Fz",
     "email": "support@rainfrog.ai",
     "url": "https://www.rainfrog.ai"
   },
   "homepage": "https://www.rainfrog.ai/mcp",
-  "repository": "https://github.com/Mesh-Flow-AI/rainfrog-claude-plugin",
+  "repository": "https://github.com/Mesh-Flow-AI/rainfrog-plugin",
   "license": "LicenseRef-Rainfrog-Proprietary",
   "keywords": ["image", "video", "campaigns", "studio", "canvas"],
   "icon": "./assets/logo.png",
